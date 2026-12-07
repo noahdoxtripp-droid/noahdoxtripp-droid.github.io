@@ -1,5 +1,18 @@
 {
- "partners": {},
+ "partners": {
+  "p1796622165154": {
+   "metadata": {
+    "createdAt": 1796622165154
+   },
+   "name": "Sanchos Burritos",
+   "photo": "",
+   "team": "africa",
+   "url": "https://sanchostaqueria.com/lytton-ave?utm_source=google",
+   "what": "15% of a night's profits donated to BTC Africa, helping bring clean water to families in rural communities.",
+   "when": "November 24, 2026",
+   "where": "491 Lytton Ave, Palo Alto, CA 94301"
+  }
+ },
  "raised": {
   "africa": 1210.0,
   "antarctica": 375.0,
